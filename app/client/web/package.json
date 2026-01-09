@@ -34,7 +34,7 @@
     "react-easy-crop": "^5.0.8",
     "react-image-file-resizer": "^0.4.8",
     "react-resize-detector": "^11.0.1",
-    "react-router-dom": "^6.26.0",
+    "react-router-dom": "^6.30.3",
     "redaxios": "^0.5.1",
     "ts-jest": "29.0.2",
     "ts-node": "10.9.1",
